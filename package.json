@@ -1,8 +1,12 @@
 {
-  "name": "tidyfactor-cleaner",
-  "version": "1.3.0",
-  "description": "Universal Developer Environment, IDE & System Hygiene Engine with Contextual Decision Layer (CDL)",
+  "name": "@tidyfactor/cleaner",
+  "version": "1.4.0",
+  "description": "Universal Developer Environment, IDE, Framework & System Hygiene Engine with Contextual Decision Layer (CDL)",
   "main": "SKILL.md",
+  "bin": {
+    "tidyfactor-cleaner": "bin/add-skill.js",
+    "add-skill": "bin/add-skill.js"
+  },
   "keywords": [
     "tidyfactor",
     "cleaner",
@@ -16,13 +20,40 @@
     "docker",
     "devtools"
   ],
-  "author": "TidyFactor",
-  "license": "MIT",
+  "author": "TidyFactor <hello@tidyfactor.com> (https://tidyfactor.com)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TidyFactor/Cleaner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TidyFactor/Cleaner/issues"
+  },
+  "homepage": "https://tidyfactor.com",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "validate": "python tools/validate_skill.py",
+    "build": "node tools/build-skill.js"
+  },
   "files": [
     "SKILL.md",
-    "references/**/*",
+    "references",
+    "bin",
+    "tools",
+    "brand.json",
+    ".tidyfactor",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "LICENSE",
     "README.md",
     "README.ar.md",
-    "brand.json"
+    "README.fa.md",
+    "README.es.md",
+    "README.pt.md",
+    "README.zh.md",
+    "README.de.md",
+    "README.fr.md"
   ]
 }

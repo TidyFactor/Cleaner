@@ -16,6 +16,7 @@ A command dispatcher for developer workstation, IDE, and system hygiene. Conform
 | "Clean Chrome cache" / "Browser cleanup without losing logins" | `references/commands/browser.md` | `workflows/clean-browser.md` + `memory/safety-matrix.md` |
 | "Clean npm / pip / composer" / "Prune dev package caches" / "Clean Laravel / Next.js" | `references/commands/devtools.md` | `workflows/clean-devtools.md` + `memory/storage-matrix.md` |
 | "Optimize Antigravity" / "Speed up agent" / "Clean recordings" | `references/commands/agent.md` | `workflows/tune-agent.md` + `memory/agent-tuning.md` |
+| "Move app to D:/A:" / "Offload AI data" / "Create junction" | `references/commands/migrate.md` | `workflows/migrate-junction.md` + `memory/storage-matrix.md` |
 
 ## Non-negotiable constraints
 
