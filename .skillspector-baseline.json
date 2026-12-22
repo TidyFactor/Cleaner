@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:2287a5baaa6b19bf4122bdd4d318af47639397a0f30fba77ff988d6ebb613934",
+      "rule_id": "AST4",
+      "file": "publish_npm.py",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:1b7f771d4cbb7f5e1ea7ce68e1d528693575021265894ab16db5c43b69612545",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:22471a5656d3a191c3209495a24083f34d9612a5c296d97a7d239bb7dfa774da",
+      "rule_id": "RP1",
+      "file": "CHANGELOG.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:180e55882c9b600e49eda33f8cc36f2181448dee4c8ba9265ad45cbd069b010c",
+      "rule_id": "RP1",
+      "file": "README.de.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:5bfb60960d87d41a95a312fee8a4974003e8ddf970c616dc7a81644bb893b4e9",
+      "rule_id": "RP1",
+      "file": "README.es.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:db4df9940a0ae4312c56f0b767317befc4669d259161d6ef953e0e7a0776468b",
+      "rule_id": "RP1",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:2cc127c2b60bf7553ba8f6c2c0e35b74e3cf4f9ea5ccf4987cd9395eadeb7dbd",
+      "rule_id": "RP1",
+      "file": "README.fr.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:abd2c2f2e8bc8bd4dc6155c5aa2b47e1239c871174b7c707b0f8c4d39dabf3df",
+      "rule_id": "RP1",
+      "file": "README.pt.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:de8c3b4654e3eaf8eb13d1d53a1a136bec837faf5638d771dc7e39e262a88d27",
+      "rule_id": "RP1",
+      "file": "README.zh.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:c95184409e7bd58db64771b41254b1a4873b000c2326ef591842b68bee88e134",
+      "rule_id": "RP1",
+      "file": "references/memory/storage-matrix.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:1ddb1300b65325ff1543fb370f239db0fa461a94b6bf32d6f132934d561a7ee9",
+      "rule_id": "RP1",
+      "file": "references/memory/storage-matrix.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:07db4689a09ef064bdeaf03818c93006a1fa6dd2e1cd43df3b564ba4958acb42",
+      "rule_id": "AS1",
+      "file": "references/workflows/tune-agent.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:cd6ef0171e99fb5aa8ad68d6f7460789d42e0b09fa9e90089a0b985e03fea082",
+      "rule_id": "AS1",
+      "file": "references/workflows/tune-agent.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:99fad56951a0983c892f9d1c0a29826907de0b1034ade30b6d2aa170e75dd48f",
+      "rule_id": "PE3",
+      "file": "references/memory/storage-matrix.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:fcf4b1de6256ffdd5dcc6ab2ddc53587a2fff75d4d5ea3555f067cc528cd349e",
+      "rule_id": "P2",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:b76c96f021d425b10cc079fdfcc905f17baaf57c48c743a1a3a4a8bd1657e796",
+      "rule_id": "P2",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    }
+  ]
+}
