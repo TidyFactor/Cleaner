@@ -5,6 +5,17 @@ All notable changes to the `tidyfactor-cleaner` skill will be documented in this
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-08
+
+### Added
+- **NTFS Directory Junction Offloading Workflow** (`workflows/migrate-junction.md` & `commands/migrate.md`): Standardized 6-step procedure to move heavy AI/dev directories to a secondary NTFS volume (`mklink /J`) with NTFS verification, destination collision checks, process termination, `robocopy` exit-code validation (`< 8`), and post-update junction drift awareness.
+- **Pre-Purge Updater Safety Check**: Guard in `storage-matrix.md` to verify whether an app is still installed before deleting `*updater*\pending` installers, preserving orphaned installers if an auto-update failed mid-way.
+- **Additional Windows Cache & Bloat Signatures**: Added `$env:LOCALAPPDATA\CrashDumps`, superseded `$env:LOCALAPPDATA\ms-playwright` revisions, `*.previous-*` runtime backups, `*.old.*` binary update leftovers, and `NVIDIA*\CefCache` / `NVIDIA\DXCache`.
+- **Rapid Sudden-Drop Triage**: Added Robocopy `/MAXAGE:3 /MIN:31457280 /XJ` scan in `diagnose-storage.md` plus PowerShell `foreach` assignment and `ReparsePoint` guards.
+
+### Fixed
+- Clarified in `storage-matrix.md` that `$env:APPDATA\uv` holds installed `python/` and `tools/` (protected), whereas only `$env:LOCALAPPDATA\uv\cache` is disposable cache.
+
 ## [1.3.0] - 2026-10-21
 
 ### Added

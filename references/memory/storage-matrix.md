@@ -31,7 +31,7 @@ Cross-platform map of standard developer cache locations, temp directories, and 
 | **Electron Cache** | `$env:LOCALAPPDATA\electron\Cache` | `~/.cache/electron` | Direct folder deletion |
 | **App Updaters** | `$env:LOCALAPPDATA\*updater*` | `~/Library/Caches/*updater*` | Safe pending installer purge |
 | **Pip Cache** | `$env:LOCALAPPDATA\pip\cache` | `~/.cache/pip` | `pip cache purge` |
-| **UV Cache (Python)** | `$env:LOCALAPPDATA\uv\cache` | `~/.cache/uv` | `uv cache clean` |
+| **UV Cache (Python)** | `$env:LOCALAPPDATA\uv\cache` *(Note: `$env:APPDATA\uv` stores installed `python/` & `tools/` — NEVER delete)* | `~/.cache/uv` | `uv cache clean` |
 | **Composer Cache** | `$env:LOCALAPPDATA\Composer\cache` | `~/.cache/composer` | `composer clear-cache` |
 | **Cargo Cache** | `$env:USERPROFILE\.cargo\registry\cache` | `~/.cargo/registry/cache` | Prune `.crate` archives |
 | **Gradle Cache** | `$env:USERPROFILE\.gradle\caches` | `~/.gradle/caches` | Prune old wrapper versions |
@@ -68,11 +68,13 @@ Modern desktop and developer applications (Electron, Chromium, VS Code, Slack, D
 | `Cache`, `Cache_Data`, `gecko_cache` | Web resource and network response caches | **100% Safe** (regenerates automatically) |
 | `Code Cache` (`js`, `wasm`) | Pre-compiled V8 bytecode caches | **100% Safe** (re-compiled on demand) |
 | `GPUCache`, `Dawn*Cache`, `*ShaderCache*` | Compiled GPU rendering shaders and textures | **100% Safe** (driver re-generates) |
-| `Crashpad`, `crash_dump`, `*_dump` | Post-mortem diagnostic reports and mini-dumps | **100% Safe** (obsolete telemetry) |
+| `Crashpad`, `crash_dump`, `*_dump`, `$env:LOCALAPPDATA\CrashDumps` | Post-mortem diagnostic reports and mini-dumps | **100% Safe** (obsolete telemetry) |
 | `logs`, `SessionLogs`, `watch_dog` | Historical runtime execution and debug logs | **100% Safe** (ephemeral diagnostics) |
-| `*updater*\pending`, `ota-artifacts` | Downloaded staging installers and update packages | **100% Safe** (already applied or re-downloadable) |
+| `*updater*\pending`, `ota-artifacts` | Downloaded staging installers and update packages | **100% Safe** (verify app is still installed first; back up orphaned installers if an auto-update failed mid-way) |
 | `CachedExtensionVSIXs`, `CachedData` | Temporary extension installer archives | **100% Safe** (installed extensions unaffected) |
 | `app_shell_cache_*` | Cached desktop wrapper web views | **100% Safe** (ephemeral UI assets) |
+| `NVIDIA*\CefCache`, `NVIDIA\DXCache` | NVIDIA App / Overlay CEF web caches & DirectX shader cache | **100% Safe** (regenerates automatically) |
+| `ms-playwright` (superseded revisions), `*.previous-*`, `*.old.*` | Duplicate older Playwright browser builds and leftover runtime/binary update backups | **100% Safe** (keep latest active revision) |
 
 ### Inviolable User Data Signatures (STRICTLY FORBIDDEN FROM DELETING)
 

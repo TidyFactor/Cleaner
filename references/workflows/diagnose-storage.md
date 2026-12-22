@@ -18,8 +18,11 @@ One outcome: a fast, non-blocking storage report categorizing reclaimable gigaby
 
 ### Step 1: Dynamic Heavy-Hitters Profiling (Fast Tier-0 Triage)
 Instead of relying exclusively on static path lists, execute a fast non-blocking triage of top-level consumers in user application stores:
-- **Windows**: Scan immediate children of `$env:LOCALAPPDATA` and `$env:APPDATA` for directories exceeding size threshold ($\ge 100$MB) using Robocopy fast summary mode with `/R:0 /W:0`:
+- **Windows**: Scan immediate children of `$env:LOCALAPPDATA` and `$env:APPDATA` for directories exceeding size threshold ($\ge 100$MB) using Robocopy fast summary mode with `/R:0 /W:0` (and `/XJ` to avoid double-counting NTFS Junctions):
   `robocopy <subfolder> "$env:TEMP\nul_dest" /L /E /NJH /BYTES /NFL /NDL /NC /NS /XJ /R:0 /W:0 2>$null`
+  - *PowerShell Pipeline Guard*: Never pipe directly from a `foreach (...) { ... }` statement (`ParserError`); assign `$res = foreach (...) { ... }` first, and check `ReparsePoint` attributes when reporting `C:` usage.
+  - *Rapid Sudden-Drop Scan*: To pinpoint recent multi-GB growth in seconds, use Robocopy age/size filters:
+    `robocopy "$env:USERPROFILE" "$env:TEMP\nul_dest" /L /S /BYTES /XJ /XD node_modules vendor .git /MIN:31457280 /MAXAGE:3 /FP /NDL /NJH /NJS /NC /R:0 /W:0 2>$null`
 - **Linux / macOS**: Query top consumers:
   `du -sh ~/.cache/* ~/.config/* 2>/dev/null | sort -hr | head -n 25`
 

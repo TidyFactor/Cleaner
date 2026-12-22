@@ -2,9 +2,9 @@
   "name": "TidyFactor Cleaner",
   "slug": "tidyfactor-cleaner",
   "tagline": "Universal Developer Environment & System Hygiene Engine",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": "TidyFactor",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "decision_gates": [
     {
       "gate_id": "storage_triage",
